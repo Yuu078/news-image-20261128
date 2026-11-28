@@ -46,7 +46,7 @@ Entry for the make.fun competition
 23. **Gaza strike kills two MSF staff at clinic** — *MSF / Reuters.* An Israeli strike kills two staff of the medical charity Medecins Sans Frontieres outside a clinic in Gaza City late on Friday, bringing its staff killed in Gaza to 17.
 24. **Kenya cult leader guilty over 123 deaths** — *Reuters / AP.* A court in Mombasa finds doomsday cult leader Paul Mackenzie guilty of the manslaughter of 123 of his followers, who he told to fast to death in Shakahola forest.
 25. **Eight nations urge Palestinian vote by early 2027** — *Reuters.* Foreign ministers of eight countries call on the Palestinian Authority to hold legislative and presidential elections in the first quarter of 2027, regretting the postponement.
-26. **South Sudan closes voter registration** — *UNMISS / Wisdom General.* South Sudan reaches the final day of voter registration for its first general elections since independence, with polling planned for 11 February 2027.
+26. **South Sudan extends voter registration** — *South Sudan NEC / Eastleigh Voice.* South Sudan's National Elections Commission extends nationwide voter registration by seven days, to 5 December, after the initial period was due to close on 28 November, ahead of the first general elections on 11 February 2027.
 27. **Iran vows to break blockade of its ports** — *Wisdom General.* Iran says operations to break the blockade of its ports have begun, as the United States disables a tanker and Tehran vows the Strait of Hormuz stays shut to its foes.
 
 ### LATIN AMERICA (4)
